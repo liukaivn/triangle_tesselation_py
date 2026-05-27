@@ -27,19 +27,29 @@ def draw_picture(width, height):
         
     
     # code for BLUE triangles
-    
+    sg.set_fill_color(colors[2])
+    for i in range(5):
+        sg.fill_triangle(2*TRIANGLE_WIDTH, i*TRIANGLE_HEIGHT, 2*TRIANGLE_WIDTH, (i+1)*TRIANGLE_HEIGHT, 3*TRIANGLE_WIDTH, (i+1)*TRIANGLE_HEIGHT)
     
     # code for YELLOW triangles
-   
+    sg.set_fill_color(colors[5])
+    for i in range(5):
+        sg.fill_triangle(TRIANGLE_WIDTH, i*TRIANGLE_HEIGHT, 2*TRIANGLE_WIDTH, i*TRIANGLE_HEIGHT, 2*TRIANGLE_WIDTH, (i+1)*TRIANGLE_HEIGHT)
    
     # code for GREEN triangles
- 
- 
+    sg.set_fill_color(colors[1])
+    for i in range(5):
+        sg.fill_triangle(TRIANGLE_WIDTH, i*TRIANGLE_HEIGHT, TRIANGLE_WIDTH, (i+1)*TRIANGLE_HEIGHT, 2*TRIANGLE_WIDTH, (i+1)*TRIANGLE_HEIGHT)
+        
     # code for MAGENTA triangles
-    
+    sg.set_fill_color(colors[4])
+    for i in range(5):
+        sg.fill_triangle(0, i*TRIANGLE_HEIGHT, TRIANGLE_WIDTH, i*TRIANGLE_HEIGHT, TRIANGLE_WIDTH, (i+1)*TRIANGLE_HEIGHT)
     
     # code for CYAN triangles
-    
+    sg.set_fill_color(colors[3])
+    for i in range(5):
+        sg.fill_triangle(0, i*TRIANGLE_HEIGHT, 0, (i+1)*TRIANGLE_HEIGHT, TRIANGLE_WIDTH, (i+1)*TRIANGLE_HEIGHT)
     
     
 
